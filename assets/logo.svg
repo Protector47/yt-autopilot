@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-label="yt-autopilot logo">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0ea5e9"/>
+      <stop offset="1" stop-color="#1e3a8a"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="144" height="144" rx="28" fill="url(#g)"/>
+  <rect x="36" y="52" width="88" height="56" rx="12" fill="#f8fafc"/>
+  <polygon points="72,66 72,94 98,80" fill="#0ea5e9"/>
+  <circle cx="122" cy="48" r="16" fill="#facc15"/>
+  <path d="M116 48 l4 4 l8 -8" stroke="#1e3a8a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

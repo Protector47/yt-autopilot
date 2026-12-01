@@ -1,0 +1,43 @@
+# Full config showing every stage option.
+topic: How DNS Resolution Works
+output_dir: outputs
+
+script:
+  niche: computer networking
+  audience: beginner
+  tone: clear and direct
+  target_seconds: 300
+  body_points: 4
+  hook_count: 5
+
+llm:
+  # auto picks a provider from your environment keys, else offline.
+  provider: auto
+  model: null
+
+tts:
+  # offline needs no keys. Other options: gtts, elevenlabs, openai.
+  provider: offline
+  voice: null
+
+thumbnail:
+  tone: bold
+  use_ai_background: false
+
+video:
+  width: 1280
+  height: 720
+  fps: 25
+  burn_subtitles: false
+
+youtube:
+  category_id: "27"
+  privacy_status: private
+  publish_at: null
+  extra_tags:
+    - dns
+    - networking
+  client_secret: client_secret.json
+  token_path: token.json
+  # Keep publish false to run a dry run. Set true only when you mean to upload.
+  publish: false

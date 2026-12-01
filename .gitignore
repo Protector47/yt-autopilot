@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.env
+
+# Test and tooling caches
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Google OAuth secrets and tokens (never commit these)
+client_secret*.json
+*client_secret*.json
+token.json
+*token*.json
+credentials.json
+oauth_token*
+
+# Generated outputs
+outputs/
+output/
+*.mp4
+*.wav
+*.mp3
+*.srt
+!tests/**/fixtures/**

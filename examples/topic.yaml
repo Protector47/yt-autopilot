@@ -1,0 +1,11 @@
+# Minimal config: everything else uses sensible defaults.
+topic: How HTTPS Keeps Your Data Safe
+output_dir: outputs
+
+script:
+  niche: web security
+  audience: beginner
+  body_points: 3
+
+tts:
+  provider: offline
